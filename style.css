@@ -1,0 +1,231 @@
+:root {
+  --violet: #6F29E5;
+  --violet-fonce: #1E1B2E;
+  --blanc: #FFFFFF;
+  --fond: #F7F5FC;
+  --radius: 16px;
+  --max: 1080px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  background-color: var(--fond);
+  color: var(--violet-fonce);
+  line-height: 1.65;
+  padding: 40px 20px;
+}
+
+/* Conteneur centré */
+.hero, .card {
+  max-width: var(--max);
+  margin: 0 auto 30px auto;
+}
+
+/* En-tête + photo en haut */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background: var(--blanc);
+  padding: 30px;
+  border-radius: var(--radius);
+  border: 2px solid var(--violet);
+}
+
+.hero-photo img {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  object-position: center 15%;
+  border-radius: 50%;
+  border: 4px solid var(--violet);
+  display: block;
+}
+
+.badge {
+  background: var(--violet);
+  color: var(--blanc);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: 1.8rem;
+  color: var(--violet);
+  margin: 10px 0;
+}
+
+.nom {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--violet-fonce);
+  margin-top: 6px;
+}
+
+/* Cartes encadrées */
+.card {
+  background: var(--blanc);
+  padding: 30px;
+  border-radius: var(--radius);
+  border: 1px solid #E5E0F5;
+  box-shadow: 0 4px 15px rgba(111, 41, 229, 0.08);
+}
+
+.card h2 {
+  font-size: 1.4rem;
+  color: var(--violet);
+}
+
+/* Petit trait sous les titres */
+.trait {
+  width: 60px;
+  height: 4px;
+  background: var(--violet);
+  border-radius: 2px;
+  margin: 8px 0 20px 0;
+}
+
+/* Grille projets */
+.projets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.projet-item {
+  background: var(--fond);
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 4px solid var(--violet);
+}
+
+.projet-item h3 {
+  color: var(--violet);
+  margin-bottom: 6px;
+}
+
+/* Compétences */
+.skills-intro {
+  margin-bottom: 14px;
+  color: var(--violet-fonce);
+}
+
+.sous-titre {
+  font-size: 1rem;
+  color: var(--violet);
+  margin: 16px 0 8px 0;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+}
+
+.skills li {
+  background: var(--violet);
+  color: var(--blanc);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.skills-outline li {
+  background: transparent;
+  color: var(--violet);
+  border: 2px solid var(--violet);
+}
+
+/* Parcours */
+.parcours-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.parcours-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--fond);
+  padding: 14px 20px;
+  border-radius: 12px;
+  border-left: 4px solid var(--violet);
+}
+
+.parcours-item h3 {
+  color: var(--violet);
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.parcours-item .date {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--violet-fonce);
+  opacity: 0.8;
+}
+
+/* Contact */
+.contact {
+  text-align: left;
+}
+
+.contact .email {
+  margin-top: 12px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.contact .email a {
+  color: var(--violet);
+  text-decoration: none;
+  border-bottom: 2px solid var(--violet);
+  padding-bottom: 2px;
+  transition: opacity 0.2s;
+}
+
+.contact .email a:hover {
+  opacity: 0.7;
+}
+
+.contact-infos {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-infos p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.contact-infos a {
+  color: var(--violet);
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.contact-infos a:hover {
+  border-bottom-color: var(--violet);
+}
+
+/* Responsive mobile */
+@media (max-width: 600px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+}
